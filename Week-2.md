@@ -48,9 +48,10 @@ Plan van aanpak maken
 Hun deel maken zodat we gelijk aan een groepsversie kunnen beginnen
 
 
-# Naam
+# Tim Blommestijn
 **Wat heb je sinds de vorige stand-up gedaan? **
-
+gewerkt aan de behoefte analyse, maar dat had ik nog niet af
 **Wat ga je vandaag doen? **
-
+de behoefte analyse afmaken en door naar de volgende opdracht
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+nee
