@@ -37,12 +37,15 @@ Dat we niet alles vandaag afkrijgen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 
-# Naam
+# Matthijs
 **Wat heb je sinds de vorige stand-up gedaan? **
+Behoefte analyze afgemaakt en ingeleverd
 
 **Wat ga je vandaag doen? **
+Plan van aanpak maken
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Hun deel maken zodat we gelijk aan een groepsversie kunnen geginnen
 
 
 # Naam
