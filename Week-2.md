@@ -10,10 +10,10 @@ Mijn BehoefteAnalyse individueel afronden en indien alle documenten door iederee
 De individuele versies zijn laat klaar.
 
 # Matthijs
-**Wat heb je sinds de vorige stand-up gedaan? **
+**Wat heb je sinds de vorige stand-up gedaan?**
 Interview gehouden met de klant en alle antwoorden op de vragen genotuleerd.
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen?**
 De behoefte analyze uitwerken en een groepsversie maken
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
@@ -45,7 +45,7 @@ Behoefte analyze afgemaakt en ingeleverd
 Plan van aanpak maken
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-Hun deel maken zodat we gelijk aan een groepsversie kunnen geginnen
+Hun deel maken zodat we gelijk aan een groepsversie kunnen beginnen
 
 
 # Naam
