@@ -29,12 +29,15 @@ Dat we niet alles vandaag afkrijgen
 
 
 # Donderdag
-# Naam
+# Jasper
 **Wat heb je sinds de vorige stand-up gedaan? **
+Behoefte Analyze afgerond en ingeleverd
 
 **Wat ga je vandaag doen? **
+Plan van aanpak maken en groeps versie maken Behoefte Analyze
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ik zie geen obstakels
 
 
 # Matthijs
