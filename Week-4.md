@@ -35,13 +35,13 @@ krijg het hoogst waarschijnlijk niet af voor donderdag
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-# Naam
+# Matthijs
 **Wat heb je sinds de vorige stand-up gedaan? **
-
+FO bijn af
 **Wat ga je vandaag doen? **
-
+FO afmaken en daarna groepsversie
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+geen
 # Tim Blommestijn
 **Wat heb je sinds de vorige stand-up gedaan? **
 aan het fo gewerkt
