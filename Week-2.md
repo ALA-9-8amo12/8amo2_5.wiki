@@ -20,13 +20,13 @@ De behoefte analyze uitwerken en een groepsversie maken
 Dat we niet alles vandaag afkrijgen
 
 
-# Naam
+# Tim Blommesteijn
 **Wat heb je sinds de vorige stand-up gedaan? **
-
+het interview met de klant gehad en alle antwoorden gedocumenteerd
 **Wat ga je vandaag doen? **
-
+alles van het interview verwerken in de behoefte analyze
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+waarschijnlijk is het niet allemaal af vandaag
 
 # Donderdag
 # Jasper
