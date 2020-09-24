@@ -11,7 +11,7 @@ Dat sommige groepsleden de individuele versie niet af hebben
 
 # Jasper
 **Wat heb je sinds de vorige stand-up gedaan? **
-90% van FO Individueel af.
+Deel van FO Individueel af.
 
 **Wat ga je vandaag doen? **
 FO Afmaken en groepsversie maken
@@ -28,12 +28,15 @@ aan het fo verder werken
 krijg het hoogst waarschijnlijk niet af voor donderdag
 # Donderdag
 
-# Naam
+# Jasper
 **Wat heb je sinds de vorige stand-up gedaan? **
+FO voor 99% afgerond
 
 **Wat ga je vandaag doen? **
+FO Afmaken en groepsversie
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nee
 
 # Matthijs
 **Wat heb je sinds de vorige stand-up gedaan? **
@@ -42,6 +45,7 @@ FO bijn af
 FO afmaken en daarna groepsversie
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 geen
+
 # Tim Blommestijn
 **Wat heb je sinds de vorige stand-up gedaan? **
 aan het fo gewerkt
