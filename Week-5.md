@@ -1,6 +1,6 @@
 # Donderdag
 
-# Naam
+# Matthijs van Zetten
 **Wat heb je sinds de vorige stand-up gedaan? **
 Begin gemaakt aan TO
 
