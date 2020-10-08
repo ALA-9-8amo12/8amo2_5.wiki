@@ -29,12 +29,15 @@ Nee
 
 # Donderdag
 
-# Naam
+# Matthijs van Zetten
 **Wat heb je sinds de vorige stand-up gedaan? **
+Ontwikkelomgeving individueel
 
 **Wat ga je vandaag doen? **
+Ontwikkelomgeving groep uploaden
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Geen, iedereen heeft zijn deel af
 
 # Jasper
 **Wat heb je sinds de vorige stand-up gedaan? **
