@@ -7,13 +7,13 @@ alles afgerond
 kijken waar de rest is
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 nee
-# Naam
+# Matthijs
 **Wat heb je sinds de vorige stand-up gedaan? **
-
+Alle documentatie afronden
 **Wat ga je vandaag doen? **
-
+Android project aanmaken, en pushen naar github. Tim helpen met de splashscreen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Ik verwacht geen obstakels en ik ga Tim helpen
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
 
