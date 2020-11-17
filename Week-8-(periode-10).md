@@ -10,7 +10,7 @@ niet echt
 **Wat heb je sinds de vorige stand-up gedaan?**
 samen bepaald met het groepje dat we kotlin gaan gebruiken
 **Wat ga je vandaag doen?**
-Project java verwijderen uit github, Kotlin project aanmaken en pushen en een dummy pagina maken. 
+Project java verwijderen uit github, Kotlin project aanmaken en daarna proberen menu pagina te maken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Misschien conflicten omdat we aan hetzelfde project werken
 
