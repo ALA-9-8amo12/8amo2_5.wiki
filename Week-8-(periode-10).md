@@ -25,12 +25,13 @@ Niets, ik lig ziek op bed.
 Me gezondheid?
 
 # Donderdag
-## Naam
+## Matthijs van Zetten
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Menu pagina gemaakt
 **Wat ga je vandaag doen?**
-
+Jasper / Tim helpen om de dummy paginas te maken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nee
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
