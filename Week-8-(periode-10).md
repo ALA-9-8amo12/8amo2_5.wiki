@@ -14,13 +14,15 @@ Project java verwijderen uit github, Kotlin project aanmaken en daarna proberen 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Misschien conflicten omdat we aan hetzelfde project werken
 
-## Naam
+## Jasper
 **Wat heb je sinds de vorige stand-up gedaan?**
+bepaald welke android versie we gebruiken en welke taal
 
 **Wat ga je vandaag doen?**
+Niets, ik lig ziek op bed.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Me gezondheid?
 
 # Donderdag
 ## Naam
@@ -37,9 +39,12 @@ Misschien conflicten omdat we aan hetzelfde project werken
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Jasper
 **Wat heb je sinds de vorige stand-up gedaan?**
+Thuis op bed gelegen
 
 **Wat ga je vandaag doen?**
+Werken aan dummy pagina's.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Android werkt tegen
