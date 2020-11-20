@@ -35,11 +35,11 @@ Nee
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+splashscreen gemaakt
 **Wat ga je vandaag doen?**
-
+door naar de dummy pagina's te maken / afhelpen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nope geen problemen
 ## Jasper
 **Wat heb je sinds de vorige stand-up gedaan?**
 Thuis op bed gelegen
