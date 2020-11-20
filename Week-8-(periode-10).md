@@ -33,7 +33,7 @@ Jasper / Tim helpen om de dummy paginas te maken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee
 
-## Naam
+## Tim Blommestijn
 **Wat heb je sinds de vorige stand-up gedaan?**
 splashscreen gemaakt
 **Wat ga je vandaag doen?**
