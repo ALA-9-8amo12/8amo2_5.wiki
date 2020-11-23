@@ -15,12 +15,15 @@ dat er nog geen data in de database staat bijvoorbeeld
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Jasper
 **Wat heb je sinds de vorige stand-up gedaan?**
+Dummy pagina's voor menu screens.
 
 **Wat ga je vandaag doen?**
+Firebase db aanmaken.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+none
 
 
 # Dinsdag
