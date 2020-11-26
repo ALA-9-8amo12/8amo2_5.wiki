@@ -67,9 +67,10 @@ plaatjes en text inladen vanuit firebase database
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Jasper
 **Wat heb je sinds de vorige stand-up gedaan?**
 Een examen
+
 **Wat ga je vandaag doen?**
 Werken aan de Database
 
