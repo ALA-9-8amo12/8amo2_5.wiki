@@ -72,8 +72,7 @@ nee
 Een examen
 
 **Wat ga je vandaag doen?**
-Werken aan de Database
+Werken aan de Database. Plus geluid laten afspelen in de app.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
-
+Alles wat mogenlijk is.
