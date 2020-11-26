@@ -34,13 +34,13 @@ none
 - Examen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 - Examen
-## Naam
+## tim blommestijn
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+examen
 **Wat ga je vandaag doen?**
-
+examen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+examen
 ## Jasper
 **Wat heb je sinds de vorige stand-up gedaan?**
 Firebase DB aangemaakt en gelinkt.
@@ -60,13 +60,13 @@ plaatjes en text inladen vanuit firebase database
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Tim Blommestijn
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+begonnen met database structuur
 **Wat ga je vandaag doen?**
-
+data importeren
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 ## Jasper
 **Wat heb je sinds de vorige stand-up gedaan?**
 Een examen
