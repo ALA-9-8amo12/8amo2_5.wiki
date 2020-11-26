@@ -27,13 +27,13 @@ none
 
 
 # Dinsdag
-## Naam
+## Matthijs
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+- Examen
 **Wat ga je vandaag doen?**
-
+- Examen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+- Examen
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
@@ -50,13 +50,13 @@ none
 
 
 # Donderdag
-## Naam
+## Matthijs
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+-
 **Wat ga je vandaag doen?**
-
+plaatjes en text inladen vanuit firebase database
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+-
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
