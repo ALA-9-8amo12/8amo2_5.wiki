@@ -41,10 +41,12 @@ none
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Jasper
 **Wat heb je sinds de vorige stand-up gedaan?**
+Firebase DB aangemaakt en gelinkt.
 
 **Wat ga je vandaag doen?**
+EXAMENS
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
@@ -52,15 +54,9 @@ none
 # Donderdag
 ## Matthijs
 **Wat heb je sinds de vorige stand-up gedaan?**
--
+
 **Wat ga je vandaag doen?**
 plaatjes en text inladen vanuit firebase database
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
--
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
-
-**Wat ga je vandaag doen?**
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
@@ -68,6 +64,14 @@ plaatjes en text inladen vanuit firebase database
 **Wat heb je sinds de vorige stand-up gedaan?**
 
 **Wat ga je vandaag doen?**
+
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+## Naam
+**Wat heb je sinds de vorige stand-up gedaan?**
+Een examen
+**Wat ga je vandaag doen?**
+Werken aan de Database
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
