@@ -25,12 +25,15 @@ nee
 
 
 # Dinsdag
-## Naam
+## Matthijs
 **Wat heb je sinds de vorige stand-up gedaan?**
+categorie menu gemaakt
 
 **Wat ga je vandaag doen?**
+de intents werken krijgen, en zorgen dat hij de juiste caterogie op haalt uit firebase als je op die cat klikt
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+nee
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
