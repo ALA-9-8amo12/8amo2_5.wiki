@@ -16,13 +16,17 @@ nee
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Jasper
 **Wat heb je sinds de vorige stand-up gedaan?**
+Firebase DB gemaakt en begonnen met geluid fragmenten afspelen.
 
 **Wat ga je vandaag doen?**
+DB Structuur hermaken voor beter overzicht.
+Door met geluid fragment.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Excel functies weet ik niet.
+DB is niet gekoppeld.
 
 # Dinsdag
 ## Matthijs
@@ -42,13 +46,15 @@ nee
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Jasper
 **Wat heb je sinds de vorige stand-up gedaan?**
+DB Structuur veranderd en Excel gekoppeld.
 
 **Wat ga je vandaag doen?**
+DB Helemaal vullen en geluid fragment afmaken.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Kotlin werkt iets anders dan Java en kan daar in de problemen komen
 
 # Donderdag
 ## Naam
