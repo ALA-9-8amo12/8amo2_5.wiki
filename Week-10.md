@@ -57,13 +57,13 @@ DB Helemaal vullen en geluid fragment afmaken.
 Kotlin werkt iets anders dan Java en kan daar in de problemen komen
 
 # Donderdag
-## Naam
+## Matthijs
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Intents werkend gemaakt, en gezorgd dat oefen weet welke categorie er is gekozen
 **Wat ga je vandaag doen?**
-
+zorgen dat oefen de juiste data ophaalt op basis van de caterogie
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
