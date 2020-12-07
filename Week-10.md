@@ -71,11 +71,13 @@ nee
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Jasper
 **Wat heb je sinds de vorige stand-up gedaan?**
+Kotlin beetje geleerd en MediaPlayer laten werken zoals ik het wilt.
 
 **Wat ga je vandaag doen?**
+Werken aan oefenen maken.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Specifieke data uitlezen
 
