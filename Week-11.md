@@ -63,10 +63,11 @@ Alles kan fout gaan.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Jasper
 **Wat heb je sinds de vorige stand-up gedaan?**
 
 **Wat ga je vandaag doen?**
+Examen Nederlands
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
