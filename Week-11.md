@@ -38,13 +38,15 @@ Speel pagina afmaken
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Jasper
 **Wat heb je sinds de vorige stand-up gedaan?**
+Oefenen afgemaakt
 
 **Wat ga je vandaag doen?**
+Kijken of ik Matthijs kan helpen
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Alles kan fout gaan. 
 
 # Donderdag
 ## Naam
