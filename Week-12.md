@@ -5,7 +5,7 @@ Speel is af
 **Wat heb je sinds de vorige stand-up gedaan?**
 Speel method afgemaakt
 **Wat ga je vandaag doen?**
-Verder met 
+Verder met score
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee. Mijn hele groepje is afwezig
 ## Naam
