@@ -28,13 +28,13 @@ Nee. Mijn hele groepje is afwezig
 
 
 # Dinsdag
-## Naam
+## Matthijs
 **Wat is af? En wat moet nog gedaan worden deze week?**
-
+Speel is af. Score moet nog gemaakt worden.
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Speel afgemaakt
 **Wat ga je vandaag doen?**
-
+Tim helpen met het maken van Score
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 ## Naam
