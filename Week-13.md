@@ -6,13 +6,13 @@ Ik was op examen
 Ik was op examen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Ik was op examen
-## Naam
+## Tim Blommestijn
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+een begin gemaakt aan het score scherm
 **Wat ga je vandaag doen?**
-
+verder werrken aan het scoren scherm
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+verwacht relatief weinig problemen
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
@@ -29,13 +29,13 @@ Tim geholpen met score
 Tim mogelijk helpen met score
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee
-## Naam
+## Tim Blommestijn
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+gewerkt aan het score scherm
 **Wat ga je vandaag doen?**
-
+verder aan het score scherm
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
