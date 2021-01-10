@@ -13,13 +13,13 @@ een begin gemaakt aan het score scherm
 verder werrken aan het scoren scherm
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 verwacht relatief weinig problemen
-## Naam
+## Jasper
 **Wat heb je sinds de vorige stand-up gedaan?**
 
 **Wat ga je vandaag doen?**
-
+Kijken of ik kan helpen met score scherm.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 
 # Dinsdag
 ## Matthijs
@@ -36,13 +36,13 @@ gewerkt aan het score scherm
 verder aan het score scherm
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 nee
-## Naam
+## Jasper
 **Wat heb je sinds de vorige stand-up gedaan?**
 
 **Wat ga je vandaag doen?**
-
+Nieuwe designs bekijken en bespreken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 
 # Donderdag
 ## Matthijs van Zetten
@@ -59,11 +59,11 @@ Nee
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Jasper
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Designs bekeken
 **Wat ga je vandaag doen?**
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 
