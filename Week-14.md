@@ -22,13 +22,13 @@ Nee
 
 
 # Dinsdag
-## Naam
+## Matthijs
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Tim gehoplen
 **Wat ga je vandaag doen?**
-
+tim helpen als hij dat nodig heeft
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+geen
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
