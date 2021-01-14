@@ -45,13 +45,13 @@ geen
 
 
 # Donderdag
-## Naam
+## Matthijs van Zetten
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+-
 **Wat ga je vandaag doen?**
-
+Kijken of tim hulp nodig heeft met score, anders werken aan andere vakken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+-
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
