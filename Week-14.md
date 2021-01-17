@@ -6,13 +6,13 @@ Tim geholpen met de ScoreActivity
 Tim helpen / kijken wat er nog meer gedaan moet worden
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee
-## Naam
+## Tim Blommesteijn
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+bezig met de score activity
 **Wat ga je vandaag doen?**
-
+de score activity
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
@@ -29,11 +29,11 @@ Tim gehoplen
 tim helpen als hij dat nodig heeft
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 geen
-## Naam
+## Tim Blommestijn
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+bezig geweest met de score activity
 **Wat ga je vandaag doen?**
-
+verder met de score activity
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 ## Naam
@@ -52,11 +52,11 @@ geen
 Kijken of tim hulp nodig heeft met score, anders werken aan andere vakken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 -
-## Naam
+## Tim Blommestijn
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+de score activity
 **Wat ga je vandaag doen?**
-
+de score activity
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 ## Naam
